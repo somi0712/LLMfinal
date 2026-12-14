@@ -165,6 +165,8 @@ LLM 수업(순천향대 AI빅데이터학과, 2026-2학기) 프로젝트이고, 
 
 - 환경: conda `l.l.m` (Jupyter 커널 이름 `llm_env`), Python 3.14, torch 2.11.0+cu128, transformers 5.x, langchain 1.x + langchain-classic, sentence-transformers, faiss-cpu, rank-bm25, bitsandbytes
 - GPU가 없으면 LLM 단계를 건너뛰고 나머지만 실행합니다.
+- API 키: 프로젝트 폴더에 `.env` 파일을 만들고 `MEMETA_YOUTUBE_API_KEY=`, `NAVER_HUB_KEY_ID=`, `NAVER_HUB_KEY=` 세 줄을 채웁니다. 유튜브 키가 없으면 해당 수집 단계는 건너뛰고 저장된 수집본(`data/`)으로 나머지를 실행합니다. 네이버는 키가 없으면 웹 흐름으로 수집합니다.
+- `outputs/now_embeddings.npy`(103MB)는 GitHub 용량 제한으로 올리지 않았습니다. 03을 실행하면 다시 만들어지며, 원본 해시는 `outputs/now_embeddings.npy.sha1`에 있습니다.
 
 ## 주의
 
