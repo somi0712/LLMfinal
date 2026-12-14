@@ -1,0 +1,25 @@
+# 노트북 00~08 실행용. 먼저 requirements.txt 를 설치한 뒤 이 파일을 설치합니다.
+# torch 는 GPU에 맞는 빌드를 https://pytorch.org 에서 먼저 설치하세요 (예: CUDA 12.8 → cu128).
+# 버전은 실제로 노트북을 돌린 환경 기준 하한입니다.
+-r requirements.txt
+torch>=2.7
+transformers>=5.0
+accelerate>=1.14
+bitsandbytes>=0.50
+sentence-transformers>=6.0
+bertopic>=0.17
+umap-learn>=0.5
+hdbscan>=0.8
+scikit-learn>=1.6
+numpy>=2.4
+scipy>=1.17
+joblib>=1.5
+faiss-cpu>=1.15
+rank-bm25>=0.2
+langchain-core>=1.6
+langchain-classic>=1.0
+kiwipiepy
+matplotlib>=3.10
+plotly>=7.0
+altair>=6.0
+ipython>=9

@@ -30,7 +30,7 @@ def evidence_tables():
     baseline = pd.read_csv(ROOT / "meme_word_lifecycle.csv").set_index("유행어")
     cards = {}
     for filename in ("meme_cards.md", "meme_cards_v4.md"):
-        for block in (DATA / filename).read_text().split("\n## ")[1:]:
+        for block in (DATA / filename).read_text(encoding="utf-8").split("\n## ")[1:]:
             head, *lines = block.splitlines()
             fields = dict(line[2:].split(": ", 1) for line in lines
                           if line.startswith("- ") and ": " in line)

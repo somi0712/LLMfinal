@@ -456,7 +456,7 @@ def s08():
     cards["BERTopic"] = len(pd.read_csv(SEARCH / "topic_stage1.csv"))
     cards["분류(고전)"] = len(pd.read_csv(SEARCH / "clf_classic.csv"))
     cards["분류(미세조정)"] = len(pd.read_csv(SEARCH / "clf_transformers.csv"))
-    cards["검색"] = json.loads((SEARCH / "best_rag.json").read_text())["n_configs"]
+    cards["검색"] = json.loads((SEARCH / "best_rag.json").read_text(encoding="utf-8"))["n_configs"]
     cards["타이밍 임계값"] = len(thr)
     cards["LLM 생성(답변)"] = len(prm) + len(pro)
     fig, ax = plt.subplots(2, 3, figsize=(20, 10)); ax = ax.ravel()
